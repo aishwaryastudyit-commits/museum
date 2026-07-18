@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://mgp02mkor0at"]
+
+[ext_resource type="Script" uid="uid://c08wasn15av5" path="res://camera_3_df.gd" id="1_a0tk4"]
+[ext_resource type="PackedScene" uid="uid://xoeq6onrqv8p" path="res://the_picture_gallery_low_poly__vr.glb" id="2_a0tk4"]
+[ext_resource type="PackedScene" uid="uid://btjgx0bhoc6cy" path="res://cute_alien_character.glb" id="2_r3fl7"]
+[ext_resource type="Script" uid="uid://bhom6odmdupsm" path="res://cute_alien_character.gd" id="3_jka67"]
+[ext_resource type="PackedScene" uid="uid://4eboesg7b23g" path="res://medieval_door.glb" id="6_i5arm"]
+[ext_resource type="PackedScene" uid="uid://bsxp0t06j1qja" path="res://furniture all edited.tscn" id="7_jsk3o"]
+[ext_resource type="PackedScene" uid="uid://bwnnsnsgvbj4o" path="res://stella.glb" id="7_wc5p8"]
+[ext_resource type="PackedScene" uid="uid://bcsj6qpi6pmve" path="res://statue_of_liberty.glb" id="8_jsk3o"]
+[ext_resource type="PackedScene" uid="uid://b4trp5i1y7dv" path="res://deer_statue_stylized.glb" id="9_4arys"]
+[ext_resource type="PackedScene" uid="uid://vpjpolfbccv2" path="res://animal_crossing_new_horizons_moai_statue.glb" id="10_6iypd"]
+
+[node name="Node3D" type="Node3D" unique_id=153723486]
+
+[node name="Sketchfab_Scene" parent="." unique_id=1464435959 instance=ExtResource("2_a0tk4")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=65527481]
+transform = Transform3D(0.70710677, -0.49999994, 0.50000024, -0.67009217, -0.69960666, 0.24804673, 0.22578013, -0.5104417, -0.8297425, 0.025865734, 1.6358712, -3.650569)
+
+[node name="Sketchfab_Scene4" parent="." unique_id=1549544394 instance=ExtResource("6_i5arm")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1, 0, -1.97)
+
+[node name="Sketchfab_Scene5" parent="." unique_id=980837990 instance=ExtResource("7_wc5p8")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.3, 0.011, -2.707)
+
+[node name="Sketchfab_Scene2" parent="." unique_id=1130593600 instance=ExtResource("7_jsk3o")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0.371, -0.009, -3.2)
+
+[node name="Sketchfab_Scene3" parent="." unique_id=1812052801 instance=ExtResource("2_r3fl7")]
+transform = Transform3D(-0.32311276, 0, 0.2357925, 0, 0.39999998, 0, -0.2357925, 0, -0.32311276, -1.5165786, 0.5009693, -0.97343254)
+script = ExtResource("3_jka67")
+
+[node name="Camera3D" type="Camera3D" parent="Sketchfab_Scene3" unique_id=450719909]
+transform = Transform3D(-0.8457852, 0, -2.3525836, 0, 2.5000002, 0, 2.3525836, 0, -0.8457852, 0.5053575, 0.4472959, 0.804291)
+current = true
+script = ExtResource("1_a0tk4")
+
+[node name="Sketchfab_Scene6" parent="." unique_id=1648808509 instance=ExtResource("8_jsk3o")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.13469982, 0.44114828, 0.62744904)
+
+[node name="Sketchfab_Scene7" parent="." unique_id=1782569879 instance=ExtResource("9_4arys")]
+transform = Transform3D(2.5963888, 0, 1.5029186, 0, 3, 0, -1.5029186, 0, 2.5963888, 0.02860491, 0.044, 2.052)
+
+[node name="Sketchfab_Scene8" parent="." unique_id=1335819786 instance=ExtResource("10_6iypd")]
+transform = Transform3D(-0.77134514, 0, -0.9192533, 0, 1.1999999, 0, 0.9192533, 0, -0.77134514, 0.12088776, 0, -0.62173295)
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=1876321949]
+transform = Transform3D(1, 2.1201009e-08, 5.485707e-09, -2.1201009e-08, 0.87450165, 0.48502254, 5.4857074e-09, -0.48502254, 0.87450165, 0, 1.3968394, 2.5424218)
+
+[node name="DirectionalLight3D3" type="DirectionalLight3D" parent="." unique_id=2049744841]
+transform = Transform3D(0.46943817, 0.45794696, 0.7549255, -0.49761686, -0.5690616, 0.6546346, 0.729387, -0.68297404, -0.039257057, 2.1990082, 1.6769545, -0.17470884)
+
+[node name="DirectionalLight3D4" type="DirectionalLight3D" parent="." unique_id=267126757]
+transform = Transform3D(-0.3652928, -0.49944097, -0.7855698, -0.571788, -0.5455495, 0.6127269, -0.73458815, 0.67300415, -0.086289, -1.9299638, 1.6358712, -0.380126)
+
+[node name="DirectionalLight3D5" type="DirectionalLight3D" parent="." unique_id=2015276150]
+transform = Transform3D(0.31504604, -0.25713685, 0.91357905, 0.7682595, -0.49609056, -0.40456298, 0.5572461, 0.82932174, 0.04125647, 1.8295748, -0.6636934, -1.9362135)
+
+[node name="DirectionalLight3D6" type="DirectionalLight3D" parent="." unique_id=1525379115]
+transform = Transform3D(0.53744936, -0.32236275, -0.77925014, -0.63294953, 0.4564074, -0.62535393, 0.5572462, 0.82932186, 0.041256543, -1.0172431, -0.9027393, 1.5694857)
